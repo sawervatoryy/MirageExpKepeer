@@ -1,0 +1,42 @@
+# MirageExpKeeper v0.1 [MirageStudio]
+
+menu-animation: true
+animation-step-ticks: 1      # 1 или 2
+click-cooldown-ms: 350
+chat-input-timeout-seconds: 30
+
+# REAL_TIME — время идёт всегда; ONLINE_ONLY — только пока эффект действует в сети
+timer-mode: REAL_TIME
+# Максимум накопленного времени одного эффекта
+max-stacked-hours: 72
+# FIXED: 30 ур. = 1395 XP для всех; TOP: у игрока снимается 30 верхних уровней
+level-price-mode: FIXED
+effect-particles: false
+
+artifact:
+  material: HEART_OF_THE_SEA   # или NETHER_STAR, PLAYER_HEAD
+  head-texture: ""             # base64-значение textures для PLAYER_HEAD
+  name: "&#00ACFF[Артефакт]"
+  lore:
+    - "&fХранит эффекты Хранителя опыта"
+    - ""
+    - "{effects}"
+  empty-line: "&7[пусто]"
+  effect-line: "&f{effect} {level} &#00ACFF[{time}]"
+  # OFFHAND — только левая рука; INVENTORY — любой слот инвентаря
+  activation: OFFHAND
+  max-active: 1                # сколько Артефактов действует одновременно
+  max-effects: 8
+  glow-when-charged: true
+
+invest:
+  enabled: true
+  placeholder: "%mirageinvest_bonus_exp%"
+  require-mirageinvest: true
+  # percent: "25" = +25% | multiplier: "1.25" = +25%
+  value-type: percent
+  fallback-multiplier: 1.0
+  max-multiplier: 5.0
+  refresh-ticks: 100
+  require-player-killer: true
+  command: "invest"

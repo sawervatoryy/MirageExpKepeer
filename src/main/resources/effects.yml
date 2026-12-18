@@ -1,0 +1,66 @@
+# Эффекты Хранителя. price: "30L" — уровни, "500xp" — очки; duration: 30m, 12h, 1d
+effects:
+  water_breathing:
+    type: water_breathing
+    name: "Водное дыхание"
+    level: 1
+    price: "15L"
+    duration: "12h"
+    icon: PUFFERFISH
+    enabled: true
+  night_vision:
+    type: night_vision
+    name: "Ночное зрение"
+    level: 1
+    price: "15L"
+    duration: "12h"
+    icon: GOLDEN_CARROT
+    enabled: true
+  saturation:
+    type: saturation
+    name: "Сытость"
+    level: 1
+    price: "30L"
+    duration: "12h"
+    icon: COOKED_BEEF
+    enabled: true
+  fire_resistance:
+    type: fire_resistance
+    name: "Огнестойкость"
+    level: 1
+    price: "25L"
+    duration: "12h"
+    icon: MAGMA_CREAM
+    enabled: true
+  haste:
+    type: haste
+    name: "Спешка"
+    level: 1
+    price: "25L"
+    duration: "12h"
+    icon: GOLDEN_PICKAXE
+    enabled: true
+  speed:
+    type: speed
+    name: "Скорость"
+    level: 2
+    price: "30L"
+    duration: "12h"
+    icon: SUGAR
+    enabled: true
+  regeneration:
+    type: regeneration
+    name: "Регенерация"
+    level: 1
+    price: "40L"
+    duration: "12h"
+    icon: GHAST_TEAR
+    enabled: true
+  resistance:
+    type: resistance
+    name: "Сопротивление"
+    level: 1
+    price: "40L"
+    duration: "12h"
+    icon: SHIELD
+    enabled: true

@@ -1,0 +1,5 @@
+# Управляется редактором /expkeeper edit
+artifact:
+  enabled: true
+  price: "30L"
+items: {}

@@ -1,0 +1,135 @@
+shop-title: "&#00ACFF[&8Хранитель опыта&#00ACFF]"
+editor-title: "&#00ACFF[&8Редактор Хранителя&#00ACFF]"
+border:
+  material: BLACK_STAINED_GLASS_PANE
+  slots: [0, 1, 2, 6, 7, 8, 9, 17, 18, 26, 27, 35, 36, 44, 45, 47, 51, 52]
+# Акцентные стёкла (только в магазине)
+accent:
+  material: LIGHT_BLUE_STAINED_GLASS_PANE
+  slots: [10, 11, 12, 13, 14, 15, 16]
+content-slots: [19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34, 37, 38, 39, 40, 41, 42, 43]
+# Кнопки с одинаковым слотом относятся к разным экранам
+buttons:
+  tab-items:
+    slot: 3
+    material: CHEST
+    name: "&#00ACFF[Предметы]"
+    lore:
+      - "&fПредметы Хранителя опыта"
+  tab-effects:
+    slot: 5
+    material: BREWING_STAND
+    name: "&#00ACFF[Эффекты]"
+    lore:
+      - "&fЭффекты Хранителя"
+  info:
+    slot: 4
+    material: EXPERIENCE_BOTTLE
+    name: "&#00ACFF[Ваш опыт]"
+    lore:
+      - "&fУровень: &#00ACFF{level}"
+      - "&fОчки: &#00ACFF{xp} XP"
+      - "&fСтраница: &#00ACFF{page}/{pages}"
+  invest:
+    slot: 49
+    material: EMERALD
+    name: "&#00ACFF[Инвестиции сервера]"
+    lore:
+      - "&fОпыт с мобов: &#00ACFFx{multiplier} &f(+{percent}%)"
+      - "&#00ACFF[Открыть /invest]"
+  transfer:
+    slot: 46
+    material: HEART_OF_THE_SEA
+    name: "&#00ACFF[Перенести всё на Артефакт]"
+    lore:
+      - "&fВозьмите пустой Артефакт в руку"
+      - "&7Shift+ЛКМ по эффекту — перенести один"
+  prev:
+    slot: 48
+    material: ARROW
+    name: "&#00ACFF[Назад]"
+  next:
+    slot: 50
+    material: ARROW
+    name: "&#00ACFF[Дальше]"
+  close:
+    slot: 53
+    material: BARRIER
+    name: "&#00ACFF[Закрыть]"
+  save:
+    slot: 45
+    material: LIME_CONCRETE
+    name: "&#00ACFF[Сохранить и применить]"
+  discard:
+    slot: 46
+    material: RED_CONCRETE
+    name: "&#00ACFF[Отменить изменения]"
+    lore:
+      - "&fВернуть сохранённый ассортимент"
+  editor-help:
+    slot: 4
+    material: BOOK
+    name: "&#00ACFF[Как редактировать]"
+    lore:
+      - "&fПредмет на курсоре + клик по пустому слоту"
+      - "&fили Shift+клик в инвентаре — добавить"
+      - "&fЛКМ — изменить, ПКМ — удалить / вкл-выкл"
+  preview:
+    slot: 13
+    material: STONE
+    name: " "
+  minus10:
+    slot: 19
+    material: RED_STAINED_GLASS_PANE
+    name: "&#00ACFF[-10]"
+  minus5:
+    slot: 20
+    material: PINK_STAINED_GLASS_PANE
+    name: "&#00ACFF[-5]"
+  input:
+    slot: 22
+    material: OAK_SIGN
+    name: "&#00ACFF[Ввести цену в чат]"
+    lore:
+      - "&f30L — уровни, 500xp — очки"
+  plus5:
+    slot: 24
+    material: LIME_STAINED_GLASS_PANE
+    name: "&#00ACFF[+5]"
+  plus10:
+    slot: 25
+    material: GREEN_STAINED_GLASS_PANE
+    name: "&#00ACFF[+10]"
+  unit:
+    slot: 31
+    material: EXPERIENCE_BOTTLE
+    name: "&#00ACFF[Уровни / XP]"
+  level-down:
+    slot: 37
+    material: IRON_NUGGET
+    name: "&#00ACFF[Уровень эффекта -1]"
+  level-up:
+    slot: 38
+    material: GOLD_NUGGET
+    name: "&#00ACFF[Уровень эффекта +1]"
+  icon:
+    slot: 40
+    material: ITEM_FRAME
+    name: "&#00ACFF[Иконка]"
+    lore:
+      - "&fКликните с предметом на курсоре"
+  toggle:
+    slot: 41
+    material: LEVER
+    name: "&#00ACFF[Включить / выключить]"
+  duration:
+    slot: 42
+    material: CLOCK
+    name: "&#00ACFF[Длительность]"
+    lore:
+      - "&fЛКМ +1ч, ПКМ -1ч"
+      - "&fShift+клик — ввести часы"
+  back:
+    slot: 53
+    material: ARROW
+    name: "&#00ACFF[К списку]"

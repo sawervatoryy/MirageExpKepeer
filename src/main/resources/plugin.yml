@@ -1,0 +1,26 @@
+name: MirageExpKeeper
+version: '${project.version}'
+main: org.github.sawervatoryy.mirageExpKeeper.MirageExpKeeper
+api-version: '1.21.4'
+load: POSTWORLD
+authors: [ sawervatoryy ]
+description: Магазин Хранителя опыта MirageStudio
+softdepend: [ PlaceholderAPI, MirageInvest ]
+
+libraries:
+  - org.xerial:sqlite-jdbc:3.47.1.0
+
+commands:
+  expkeeper:
+    description: Магазин Хранителя опыта
+    usage: /expkeeper [open|edit|reload|giveartifact|giveeffect]
+    aliases: [ exp ]
+    permission: mirageexp.use
+
+permissions:
+  mirageexp.use:
+    description: Пользоваться магазином
+    default: true
+  mirageexp.admin:
+    description: Редактор и админ-команды
+    default: op
